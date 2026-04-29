@@ -1,2 +1,2 @@
 # kungfu-panda
-allah huakbar
+allahuakbarr!!!
